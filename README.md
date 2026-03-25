@@ -5,7 +5,7 @@ A multi-product inventory management system built with PHP for stock tracking, S
 ## About
 
 This project is focused on managing inventory in a practical and organized way.  
-It is designed for businesses that need to track products, stock levels, pricing, suppliers, and low-stock alerts.
+It is designed for businesses that need to track products, stock levels, pricing, suppliers, and low-stock alerts. 
 
 ## Features
 
@@ -19,7 +19,7 @@ It is designed for businesses that need to track products, stock levels, pricing
 
 ## Use Case
 
-This system is useful for businesses selling multiple products across different channels and needing a simple inventory workflow.
+This system is useful for businesses selling multiple products across different channels and needing a simple inventory workflow. 
 
 ## Tech Stack
 
